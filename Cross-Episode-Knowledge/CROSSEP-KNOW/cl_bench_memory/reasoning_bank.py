@@ -93,8 +93,8 @@ Your output must strictly follow the Markdown format shown below:
 MEMORY_INJECTION_PREFIX = (
     "\n\nBelow are some memory items that I accumulated from past interactions "
     "that may be helpful to solve the task. You can use it when you feel it's "
-    "relevant. Please first explicitly discuss if you want to use each memory "
-    "item or not, and then give your response.\n\n"
+    "relevant. Follow the current task's required output format. Do not add "
+    "a separate preamble explaining which memory items you use.\n\n"
 )
 
 RETRIEVAL_INSTRUCTION = (

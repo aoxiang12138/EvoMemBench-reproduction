@@ -1,0 +1,63 @@
+{
+  "purpose": "Diagnostic format-prefix ablation; outcome-informed selection, not an unbiased benchmark estimate",
+  "parent_subset": "CL-bench_context_ge5_ctx2percat_seed42.jsonl",
+  "parent_sha256": "f943c4f9ecaa703cc44d4470713fbe34ee349ef35dec7c663d03417eae3cf21e",
+  "subset_sha256": "8d6685c61e80d42b5f846f6964d9ec54533c13ccd1a7273ce1a97c5ac9f271db",
+  "samples": 29,
+  "selection": "Three complete contexts already examined in pilot_error_review_2026-12-02.md; source order preserved",
+  "contexts": [
+    {
+      "context_id": "0c434de6-5ec4-481a-82cf-5eed2e289e74",
+      "category": "Rule System Application",
+      "sub_category": "Legal & Regulatory",
+      "samples": 10,
+      "task_ids": [
+        "ced57de0-cf8b-4f80-b241-b219e1d5246b",
+        "2aebf2fd-be0a-4495-b0ca-f175026344d4",
+        "560de5b9-672f-477d-b69f-bc5f123d84ad",
+        "7e6925fe-08db-4792-bf77-af050f55887e",
+        "afac177c-f4e8-4da0-8ea1-a47300a164fa",
+        "baa58814-bd04-4351-9664-c5aa3f91f20d",
+        "58a773b1-8565-4d5e-82ba-e3b8ce1e25fb",
+        "177dda21-7333-4b39-aadc-f7214768f3ac",
+        "91c09417-3928-457a-b61c-aac1a2de0aa3",
+        "bbbc20d9-1597-43ad-b57f-ab0542af37ff"
+      ]
+    },
+    {
+      "context_id": "3d63a777-33d8-42ab-beec-59fdaa6c15e4",
+      "category": "Rule System Application",
+      "sub_category": "Programming Syntax",
+      "samples": 12,
+      "task_ids": [
+        "b1a00198-d785-4bb9-aff3-e6bf74734bd4",
+        "c9fcbd03-1e85-4eac-93d0-616117295595",
+        "ab1e1d91-0134-4b32-9c38-b69c05b5d786",
+        "0e2d5dfc-ccec-450b-ad03-964177d9b3a0",
+        "097ce736-eb84-4f91-9bbd-6fa68967dc41",
+        "3bb8b3de-dc36-491c-a8a1-17050b3083b8",
+        "42b03106-0601-45e8-9d32-d6e355b4846d",
+        "11a8980a-67c5-44e1-bb67-f3721b7f1765",
+        "978e0c50-5ba5-4d07-9f6a-095b183cfa3d",
+        "899d4e45-2f28-49ea-b48c-47752078c271",
+        "06484b44-3cc5-4836-aeef-120b1b7483d7",
+        "11a6f663-abeb-45c4-bc0c-895f79908d62"
+      ]
+    },
+    {
+      "context_id": "3e42f2d8-c64b-4058-a91b-db84a923e94a",
+      "category": "Domain Knowledge Reasoning",
+      "sub_category": "Humanities",
+      "samples": 7,
+      "task_ids": [
+        "3a024c74-e957-4392-a909-9cb33eaed8d4",
+        "b561d684-5c14-43dc-9695-61a456cea1c5",
+        "200edc2d-f9b2-4eb8-bac0-7c28e662824c",
+        "9ab68027-e7ff-4fd5-be73-49d514471733",
+        "3e92d476-ecf3-461d-a16b-86c0ad91accf",
+        "162665eb-c3eb-4845-b1eb-85a8aadcb7c5",
+        "b0a99fb8-12ce-4930-9dc6-2122ea333af6"
+      ]
+    }
+  ]
+}
