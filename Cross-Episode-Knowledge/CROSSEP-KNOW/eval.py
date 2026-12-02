@@ -27,8 +27,7 @@ import time
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from tqdm import tqdm
-import httpx
-from openai import OpenAI
+from openai import OpenAI, Timeout
 from dotenv import load_dotenv
 
 
@@ -315,7 +314,7 @@ def main():
         client_kwargs["base_url"] = base_url
         log(f"🔗 Using {provider} API: {base_url}")
 
-    _timeout = httpx.Timeout(300.0, connect=30.0)
+    _timeout = Timeout(300.0, connect=30.0)
     client = OpenAI(**client_kwargs, timeout=_timeout)
     
     # Load data

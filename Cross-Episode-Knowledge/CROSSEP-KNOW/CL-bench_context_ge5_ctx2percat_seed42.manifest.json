@@ -1,0 +1,159 @@
+{
+  "source_file": "CL-bench_context_ge5.jsonl",
+  "source_sha256": "f4652ddcf954dd33653f91c9b40ed6138617b92e0f80d470cd1c92bb50890ce9",
+  "subset_sha256": "f943c4f9ecaa703cc44d4470713fbe34ee349ef35dec7c663d03417eae3cf21e",
+  "seed": 42,
+  "contexts_per_category": 2,
+  "selection": "sorted categories and context IDs, random.Random(seed).sample",
+  "order": "original source sample order",
+  "purpose": "balanced pilot subset; not a representative full-dataset Overall estimate",
+  "source_samples": 884,
+  "source_contexts": 120,
+  "selected_samples": 63,
+  "selected_contexts": 8,
+  "categories": {
+    "Domain Knowledge Reasoning": {
+      "source_contexts": 45,
+      "source_samples": 294,
+      "selected_contexts": 2,
+      "selected_samples": 13,
+      "contexts": [
+        {
+          "context_id": "3e42f2d8-c64b-4058-a91b-db84a923e94a",
+          "sample_count": 7,
+          "task_ids": [
+            "3a024c74-e957-4392-a909-9cb33eaed8d4",
+            "b561d684-5c14-43dc-9695-61a456cea1c5",
+            "200edc2d-f9b2-4eb8-bac0-7c28e662824c",
+            "9ab68027-e7ff-4fd5-be73-49d514471733",
+            "3e92d476-ecf3-461d-a16b-86c0ad91accf",
+            "162665eb-c3eb-4845-b1eb-85a8aadcb7c5",
+            "b0a99fb8-12ce-4930-9dc6-2122ea333af6"
+          ]
+        },
+        {
+          "context_id": "e889fd92-f82d-4bfa-ada1-83ae4e7ee762",
+          "sample_count": 6,
+          "task_ids": [
+            "bb6d0d00-b35a-4d98-9b32-ac8bd7bc554a",
+            "6ea4b356-2752-4717-a536-cfe5c084ac35",
+            "0b67521e-ef9b-4339-9f9d-00f8be59c49d",
+            "e383eb4f-70db-4dc8-a36e-c9b28ece5678",
+            "7931e7f4-ce03-4af8-a01f-d5c45d817168",
+            "ee20473b-9072-498d-815d-b97fe49a996c"
+          ]
+        }
+      ]
+    },
+    "Empirical Discovery & Simulation": {
+      "source_contexts": 4,
+      "source_samples": 27,
+      "selected_contexts": 2,
+      "selected_samples": 14,
+      "contexts": [
+        {
+          "context_id": "1fde454a-5535-4d9e-a1f1-5bc20d55e501",
+          "sample_count": 9,
+          "task_ids": [
+            "6818069f-dfbe-42c3-a100-f40a8d3e9cbf",
+            "30e74d1f-434b-4513-8688-b491a7f59fca",
+            "35bbeb01-d320-47da-b28f-c5c3596dcc49",
+            "d13286fe-8077-4c58-9a49-85f7de9b04dc",
+            "be50a239-e8d9-4e33-bf9c-6a89d0adafc9",
+            "5007f800-8842-4cc9-b5b6-696a776e10bd",
+            "43557c5f-4c20-48f2-89e0-789e38eae7b3",
+            "a9e452b3-ffbc-4d75-9ed7-f29717966312",
+            "44bd6a53-779f-49c3-8df6-e241a952e951"
+          ]
+        },
+        {
+          "context_id": "495a4880-c5aa-4f7c-a4d8-6b0693fe73d7",
+          "sample_count": 5,
+          "task_ids": [
+            "1678ff70-84da-4d5c-a06e-d8f8c0df4350",
+            "9b3a44a9-7d8d-4a0b-be68-47ef0785e92c",
+            "d0e2cc11-10fa-4025-8db3-d25558626555",
+            "8fcb4d9b-f3cb-4962-9131-724a890ad23a",
+            "e9440deb-c3a8-4e1c-b889-f8272ad8edea"
+          ]
+        }
+      ]
+    },
+    "Procedural Task Execution": {
+      "source_contexts": 41,
+      "source_samples": 306,
+      "selected_contexts": 2,
+      "selected_samples": 14,
+      "contexts": [
+        {
+          "context_id": "4bcf9b55-1dd8-45aa-b39b-e9a49efd4d26",
+          "sample_count": 7,
+          "task_ids": [
+            "7b64f07c-4bb7-465e-a8fe-4c963ec0034e",
+            "36b00a85-cb0b-4900-ab1b-31afb051a43b",
+            "4ba6cc98-1fe6-490a-9a3d-1bfe27da16fa",
+            "225b0bda-9689-44fa-a1a4-9a0dc01fad77",
+            "0b0522e3-d575-45c0-9b74-b3fd10e85cae",
+            "9c61e897-21d2-40e6-abf3-29faed2ff246",
+            "17f517bf-fd6d-4bc7-8ead-408381334032"
+          ]
+        },
+        {
+          "context_id": "6fef422c-945f-4617-904e-5c6b183296d8",
+          "sample_count": 7,
+          "task_ids": [
+            "5dff48b3-a20c-4b41-aaba-1d299f4365e5",
+            "499b8a92-09a7-4e12-9ebf-06ac243ce569",
+            "f37a2d1d-7e42-4aeb-a8b5-134758133122",
+            "667a163f-2968-440b-a0aa-6ed1ef7582e6",
+            "73c2db85-498a-4e56-bf47-b5df2fe9c76f",
+            "f01a29c4-4f53-42cc-8c0e-f9b5112129b0",
+            "8cc6d76c-150c-4e14-af1a-cbdfb7b56cf6"
+          ]
+        }
+      ]
+    },
+    "Rule System Application": {
+      "source_contexts": 30,
+      "source_samples": 257,
+      "selected_contexts": 2,
+      "selected_samples": 22,
+      "contexts": [
+        {
+          "context_id": "0c434de6-5ec4-481a-82cf-5eed2e289e74",
+          "sample_count": 10,
+          "task_ids": [
+            "ced57de0-cf8b-4f80-b241-b219e1d5246b",
+            "2aebf2fd-be0a-4495-b0ca-f175026344d4",
+            "560de5b9-672f-477d-b69f-bc5f123d84ad",
+            "7e6925fe-08db-4792-bf77-af050f55887e",
+            "afac177c-f4e8-4da0-8ea1-a47300a164fa",
+            "baa58814-bd04-4351-9664-c5aa3f91f20d",
+            "58a773b1-8565-4d5e-82ba-e3b8ce1e25fb",
+            "177dda21-7333-4b39-aadc-f7214768f3ac",
+            "91c09417-3928-457a-b61c-aac1a2de0aa3",
+            "bbbc20d9-1597-43ad-b57f-ab0542af37ff"
+          ]
+        },
+        {
+          "context_id": "3d63a777-33d8-42ab-beec-59fdaa6c15e4",
+          "sample_count": 12,
+          "task_ids": [
+            "b1a00198-d785-4bb9-aff3-e6bf74734bd4",
+            "c9fcbd03-1e85-4eac-93d0-616117295595",
+            "ab1e1d91-0134-4b32-9c38-b69c05b5d786",
+            "0e2d5dfc-ccec-450b-ad03-964177d9b3a0",
+            "097ce736-eb84-4f91-9bbd-6fa68967dc41",
+            "3bb8b3de-dc36-491c-a8a1-17050b3083b8",
+            "42b03106-0601-45e8-9d32-d6e355b4846d",
+            "11a8980a-67c5-44e1-bb67-f3721b7f1765",
+            "978e0c50-5ba5-4d07-9f6a-095b183cfa3d",
+            "899d4e45-2f28-49ea-b48c-47752078c271",
+            "06484b44-3cc5-4836-aeef-120b1b7483d7",
+            "11a6f663-abeb-45c4-bc0c-895f79908d62"
+          ]
+        }
+      ]
+    }
+  }
+}

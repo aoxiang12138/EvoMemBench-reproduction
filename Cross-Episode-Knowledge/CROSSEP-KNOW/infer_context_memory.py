@@ -27,9 +27,8 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 
-import httpx
 from dotenv import load_dotenv
-from openai import OpenAI
+from openai import OpenAI, Timeout
 from tqdm import tqdm
 
 from cl_bench_memory import (
@@ -344,7 +343,7 @@ def main():
         )
         return
 
-    _timeout = httpx.Timeout(1200.0, connect=30.0)
+    _timeout = Timeout(1200.0, connect=30.0)
     client_kwargs = {"api_key": api_key, "timeout": _timeout, "max_retries": 20}
     if base_url:
         client_kwargs["base_url"] = base_url

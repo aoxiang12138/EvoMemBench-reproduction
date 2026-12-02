@@ -156,9 +156,10 @@ class ReasoningBankMemory(Memory):
         extract_model=None,
         **kwargs,
     ):
-        if embed_provider != "dashscope":
+        if embed_provider not in ("dashscope", "openai", "qwen3"):
             raise ValueError(
-                f"ReasoningBankMemory only supports embed_provider='dashscope', "
+                f"ReasoningBankMemory supports OpenAI-compatible embedding providers "
+                f"('dashscope', 'openai', 'qwen3'), "
                 f"got {embed_provider!r}"
             )
 

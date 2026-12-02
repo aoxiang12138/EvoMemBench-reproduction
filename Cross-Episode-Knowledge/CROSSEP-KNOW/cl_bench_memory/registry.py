@@ -1,6 +1,10 @@
 """Factory for memory backends. Add new types here."""
 
-from .mem0_memory import Mem0Memory
+try:
+    from .mem0_memory import Mem0Memory
+except ImportError as exc:
+    Mem0Memory = None
+    _MEM0_IMPORT_ERROR = exc
 from .bm25_memory import BM25Memory
 from .qwen3_embedding_memory import Qwen3EmbeddingMemory
 from .graphrag_memory import GraphRAGMemory
@@ -33,6 +37,11 @@ except ImportError:
 def build_memory(memory_type: str, **kwargs):
     """Instantiate the memory backend for ``memory_type``."""
     if memory_type == "mem0":
+        if Mem0Memory is None:
+            raise ImportError(
+                "mem0 requires its optional dependencies. "
+                "Run: pip install -e ../../EvoMemBench-Memory-Systems/mem0"
+            ) from _MEM0_IMPORT_ERROR
         return Mem0Memory(**kwargs)
     if memory_type == "bm25":
         return BM25Memory(**kwargs)

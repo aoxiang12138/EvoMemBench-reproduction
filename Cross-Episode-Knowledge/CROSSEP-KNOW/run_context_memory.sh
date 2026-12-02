@@ -12,6 +12,8 @@
 #   --eval-workers N      Parallel workers for eval (default: 8)
 #   --top-k N             Memory retrieval top-k (default: 10)
 #   --memory-type TYPE    Memory backend type (default: reasoning_bank)
+#   --embed-provider NAME Embedding provider (qwen3 for local Qwen3 service)
+#   --embed-model MODEL   Embedding model served by that endpoint
 #   --no-memory           Disable memory (plain inference, skips retrieve/extract)
 #   --max-samples N       Limit total samples (for testing)
 #   --baseline PATH       Baseline graded file for comparison (optional)
@@ -35,6 +37,8 @@ WORKERS=50
 EVAL_WORKERS=50
 TOP_K=10
 MEMORY_TYPE="mem0"
+EMBED_PROVIDER=""
+EMBED_MODEL=""
 MAX_SAMPLES=""
 BASELINE="outputs/context_nomemory/CL-bench_context_ge5_deepseek-v3-2-251201_ctx_nomemory_graded.jsonl"
 SKIP_COMPARE=false
@@ -50,6 +54,8 @@ while [[ $# -gt 0 ]]; do
         --eval-workers) EVAL_WORKERS="$2"; shift 2 ;;
         --top-k)        TOP_K="$2";        shift 2 ;;
         --memory-type)  MEMORY_TYPE="$2";  shift 2 ;;
+        --embed-provider) EMBED_PROVIDER="$2"; shift 2 ;;
+        --embed-model)  EMBED_MODEL="$2"; shift 2 ;;
         --max-samples)  MAX_SAMPLES="$2";  shift 2 ;;
         --baseline)     BASELINE="$2";     shift 2 ;;
         --skip-compare) SKIP_COMPARE=true; shift ;;
@@ -82,7 +88,14 @@ if [[ "${NO_MEMORY}" == true ]]; then
 else
     INFER_ARGS+=("--top-k" "${TOP_K}" "--memory-type" "${MEMORY_TYPE}")
     if [[ "${MEMORY_TYPE}" == "qwen3_embedding_4b" ]]; then
-        INFER_ARGS+=("--embed-provider" "qwen3" "--embed-model" "Qwen/Qwen3-Embedding-4B")
+        EMBED_PROVIDER="${EMBED_PROVIDER:-qwen3}"
+        EMBED_MODEL="${EMBED_MODEL:-Qwen/Qwen3-Embedding-4B}"
+    fi
+    if [[ -n "${EMBED_PROVIDER}" ]]; then
+        INFER_ARGS+=("--embed-provider" "${EMBED_PROVIDER}")
+    fi
+    if [[ -n "${EMBED_MODEL}" ]]; then
+        INFER_ARGS+=("--embed-model" "${EMBED_MODEL}")
     fi
 fi
 if [[ -n "${MAX_SAMPLES}" ]]; then
@@ -98,6 +111,8 @@ if [[ "${NO_MEMORY}" == true ]]; then
 else
     echo "  Memory:  ${MEMORY_TYPE}"
     echo "  Top-K:   ${TOP_K}"
+    echo "  Embed provider: ${EMBED_PROVIDER:-dashscope}"
+    echo "  Embed model: ${EMBED_MODEL:-text-embedding-v4}"
 fi
 echo "  Workers (infer): ${WORKERS}"
 echo "  Workers (eval):  ${EVAL_WORKERS}"

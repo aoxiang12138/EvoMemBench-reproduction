@@ -9,7 +9,7 @@ Add a new implementation:
 
 from .base import Memory
 from .registry import build_memory
-from .mem0_memory import Mem0Memory
+from .registry import Mem0Memory
 from .bm25_memory import BM25Memory
 from .qwen3_embedding_memory import Qwen3EmbeddingMemory
 from .graphrag_memory import GraphRAGMemory
